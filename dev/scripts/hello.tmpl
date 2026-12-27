@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+# Generated for {{ .local.name }} ({{ .local.email }})
+# Location: {{ .local.city }}, {{ .local.state }} {{ .local.zip }}
+# Display: {{ .global.desktop.monitor }}
+
+echo "Hello, {{ .local.name }}!"
+echo "Welcome to {{ .global.desktop.monitor }} on $(hostname)"
+echo "Theme Font: {{ .global.theme.font }}"
