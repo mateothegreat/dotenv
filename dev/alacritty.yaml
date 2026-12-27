@@ -1,0 +1,9 @@
+colors:
+  primary:
+      background: "{{ .theme.background }}"
+      foreground: "{{ .theme.foreground }}"
+  {{- if eq .alacritty.set_cursor "true" }}
+  cursor:
+      text: "{{ .text }}"
+      cursor: "{{ .cursor }}"
+  {{- end }}
